@@ -36,3 +36,5 @@ jobs:
             git commit -m "Mirror upstream jootm2 main"
             git push origin HEAD:main
           fi
+
+# Triggered import workflow.
